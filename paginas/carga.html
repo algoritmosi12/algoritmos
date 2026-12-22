@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carga de ejercicios - Algoritmos I</title>
+    <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../node_modules/@highlightjs/cdn-assets/styles/github-dark.min.css">
+    <style>
+        .form-control:focus,
+        .form-select:focus {
+            border-color: #dc3545;
+            box-shadow: 0 0 0 0.25rem rgba(220, 53, 69, 0.25);
+        }
+    </style>
+</head>
+
+<body class="bg-secondary">
+    <nav class="navbar navbar-expand-lg bg-danger-subtle">
+        <div class="container-fluid position-relative">
+            <a class="navbar-brand" href="#">
+                <img src="../img/logoHernanSF.png" alt="logo" class="img-fluid" style="max-height: 90px;">
+            </a>
+
+            <span class="navbar-text fw-bold fs-5 text-danger-emphasis d-none d-lg-block position-absolute start-50 translate-middle-x m-0">
+                Algoritmos I
+            </span>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="nav nav-tabs border-bottom-0">
+                    <li class="nav-item">
+                        <a class="nav-link text-danger" href="./index.html">Ejercicios resueltos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active bg-danger p-2 text-white bg-opacity-75" aria-current="page" href="#">Cargar ejercicios</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container bg-white rounded d-flex flex-column p-4 my-3" style="min-height: calc(100vh - 120px);">
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+            <h1 class="h3 m-0 text-danger-emphasis">Carga de consignas</h1>
+            <span id="contador" class="badge bg-danger-subtle text-danger-emphasis fs-6">0 ejercicios</span>
+        </div>
+
+        <form id="form-carga" class="mb-4">
+            <div class="mb-3">
+                <label for="categoria" class="form-label fw-semibold">Categoría</label>
+                <select id="categoria" class="form-select" required>
+                    <option value="">Elegir categoría...</option>
+                    <option value="Selección">Selección</option>
+                    <option value="Iteración">Iteración</option>
+                    <option value="Estructuras de control">Estructuras de control</option>
+                    <option value="Funciones y procedimientos">Funciones y procedimientos</option>
+                    <option value="Arreglos">Arreglos</option>
+                    <option value="Matrices">Matrices</option>
+                    <option value="Eventos">Eventos</option>
+                    <option value="Integración">Integración</option>
+                    <option value="Base">Base</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label for="consigna" class="form-label fw-semibold">Consigna</label>
+                <textarea id="consigna" class="form-control" rows="3" required></textarea>
+            </div>
+
+            <div class="mb-3">
+                <label for="solucion" class="form-label fw-semibold">Solución</label>
+                <textarea id="solucion" class="form-control font-monospace" rows="7"></textarea>
+            </div>
+
+            <div class="d-flex flex-wrap gap-2">
+                <button type="submit" class="btn btn-danger">Agregar al borrador</button>
+                <button type="button" id="btn-guardar-archivo" class="btn btn-dark">Guardar en consignas.js</button>
+                <button type="button" id="btn-reset-borrador" class="btn btn-outline-secondary ms-auto">Descartar borrador</button>
+            </div>
+        </form>
+
+        <div id="estado" class="small text-secondary mb-3"></div>
+
+        <div id="preview-wrapper" class="rounded-3 overflow-hidden" hidden>
+            <pre class="m-0" style="white-space: pre-wrap;"><code id="preview-codigo" class="language-javascript p-3 d-block"></code></pre>
+        </div>
+    </main>
+
+    <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../node_modules/@highlightjs/cdn-assets/highlight.min.js"></script>
+    <script src="../js/carga.js" type="module"></script>
+</body>
+
+</html>

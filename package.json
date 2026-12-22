@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@highlightjs/cdn-assets": "^11.13.0",
+    "bootstrap": "^5.3.9",
+    "highlight.js": "^11.13.0",
+    "sweetalert2": "^11.26.28"
+  }
+}

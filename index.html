@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Algortimos I - Intro a la Programación</title>
+    <link rel="stylesheet" href="../node_modules/@highlightjs/cdn-assets/styles/github-dark.min.css">
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+</head>
+
+<body class="bg-secondary">
+    <!--NavBAR-->
+    <nav class="navbar navbar-expand-lg bg-danger-subtle">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"><img src="./img/logoHernanSF.png" alt="logo" class="img-fluid"
+                    style="max-height: 90px;"></a>
+                    <span class="navbar-text fw-bold fs-3 text-danger-emphasis d-none d-lg-block position-absolute start-50 translate-middle-x m-0">
+            Algoritmos I / Intro a la Programación
+        </span>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="nav nav-tabs">
+                    <li class="nav-item">
+                        <a class="nav-link active bg-danger p-2 text-white bg-opacity-75" aria-current="page" href="./index.html">Ejercicios resueltos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-danger" href="./paginas/enunciados.html">Lista de ejercicios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-danger" href="./paginas/teoria.htm">Teoría</a>
+                    </li>
+
+                </ul>
+               
+            </div>
+        </div>
+    </nav>
+
+    <!--Fin de NavBAR-->
+    <div class="container bg-secondary-subtle rounded ">
+        <div class="row mt-3">
+            <div class="col-12 d-flex align-items-center justify-content-center">
+                <!--<img src="./img/logoHernan.jpeg" alt="logo" class="img-fluid" style="max-height: 140px;">-->
+                <h1 class="mt-3 p-3 lh-1 text-danger-emphasis">Ejercicios resueltos</h1>
+            </div>
+        </div>
+
+        <form id="form" class="m-3 p-3">
+            <div class="input-group mb-3">
+                <span class="input-group-text bg-danger-subtle">Ejercicio</span>
+                <input type="number" class="form-control" id="ejercicio" placeholder="elegí el número de ejercicio y presioná 'Ver'" min="1">
+            </div>
+            <!--<div>
+                <label for="ejercicio">Ejercicio Nº</label>
+                <input type="number" name="" id="ejercicio" min="1">
+            </div>-->
+            <input type="submit" value="Ver" class="mt-3 btn btn-outline-danger">
+        </form>
+        <div class="mb-3">
+            <span id="consigna"></span>
+        </div>
+        <div class="row justify-content-center">
+
+            <div class="col-10">
+
+                <div id="divSolucion" hidden>
+                    <pre class="m-0 rounded"
+                        style="white-space: pre-wrap;"><code class="language-javascript p-3 d-block " id="solucion" ></code></pre>
+                </div>
+            </div>
+        </div>
+        <div class="text-secondary"><em> recordá que pueden haber diferentes soluciones para un mismo ejercicio</em>
+        </div>
+    </div>
+
+    <script src="../node_modules/@highlightjs/cdn-assets/highlight.min.js"></script>
+    <script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/main.js" type="module"></script>
+
+</body>
+
+</html>
